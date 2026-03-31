@@ -19,7 +19,6 @@ public class DemoVeterinaria {
         LocalDate fechaCanino = LocalDate.of(2026, 4, 15);
         listaPacientes.add(new PacienteMascota(nomCanino, pesoCanino, Especie.CANINO, duenoCanino, fechaCanino));
 
-        // 2. Ingreso de paciente FELINO (Vacuna: 10 de mayo 2026)
         System.out.println("\n-- Ingrese datos del paciente FELINO --");
         System.out.print("Nombre de la mascota: ");
         String nomFelino = tcld.next();
@@ -30,7 +29,6 @@ public class DemoVeterinaria {
         LocalDate fechaFelino = LocalDate.of(2026, 5, 10);
         listaPacientes.add(new PacienteMascota(nomFelino, pesoFelino, Especie.FELINO, duenoFelino, fechaFelino));
 
-        // 3. Ingreso de paciente EXÓTICO (Vacuna: 5 de junio 2026)
         System.out.println("\n-- Ingrese datos del paciente EXÓTICO --");
         System.out.print("Nombre de la mascota: ");
         String nomExotico = tcld.next();
@@ -43,7 +41,6 @@ public class DemoVeterinaria {
 
         System.out.println("\n¡Registro inicial completado exitosamente!");
 
-        // Menú Cíclico
         int opcion = 0;
         do {
             System.out.println("\n--- MENÚ VETERINARIO ---");
@@ -53,7 +50,6 @@ public class DemoVeterinaria {
             System.out.println("4. Salir");
             System.out.print("Seleccione opción: ");
 
-            // Lectura directa con nextInt()
             opcion = tcld.nextInt();
 
             switch (opcion) {
