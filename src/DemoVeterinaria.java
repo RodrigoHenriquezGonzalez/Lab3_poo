@@ -38,7 +38,7 @@ public class DemoVeterinaria {
         String duenoExotico = tcld.next();
         LocalDate fechaExotico = LocalDate.of(2026, 6, 5);
         listaPacientes.add(new PacienteMascota(nomExotico, pesoExotico, Especie.EXOTICO, duenoExotico, fechaExotico));
-
+//hola
         System.out.println("\n¡Registro inicial completado exitosamente!");
 
         int opcion = 0;
